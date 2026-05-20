@@ -1,7 +1,5 @@
-# Project-Portfolio
+# Project Portfolio
 Repository to hold my 3 selected projects.
-
-# CISC 480 Software Portfolio
 
 ## Overview
 
